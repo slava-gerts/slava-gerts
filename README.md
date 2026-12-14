@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/36348261/README.md)
+[README.md](https://github.com/user-attachments/files/36348433/README.md)
 # Slava Gerts
 
 Senior product engineer in Belgrade. For 10+ years I've built web apps, mostly in healthcare: portals for physicians and patients and the back-office tools behind them. I'm usually the tech lead on the features I work on. I take a business request, write the design, get the owners of every affected system to agree on it, and then build it with a small team, frontend and backend.
@@ -71,9 +71,8 @@ React, TypeScript, Next.js, Redux Toolkit, Zustand, Storybook · Python/Django, 
 
 ## Right now
 
-- Going deep on advanced TypeScript
-- Building an MCP server that gives coding agents a short structural summary of React components instead of the whole file
-- Learning production patterns for LLM features: structured output, evals, streaming UI
+- Going deeper into system design and architecture of distributed systems
+- Applying AI tools to real business problems: RAG, MCP, agents with a human in the loop, and checking that the output is actually right
 
 ## Contact
 
