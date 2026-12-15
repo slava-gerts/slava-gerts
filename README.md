@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36397585/README.md)
 # Slava Gerts
 
 Senior frontend and full-stack engineer in Belgrade. For 10+ years I've built web apps, mostly in healthcare: portals for physicians and patients and the back-office tools behind them. I'm usually the tech lead on the features I work on. I take a business request, write the design, get the owners of every affected system to agree on it, and then build it with a small team, frontend and backend.
