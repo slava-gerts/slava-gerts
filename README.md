@@ -1,7 +1,7 @@
-[README.md](https://github.com/user-attachments/files/36348433/README.md)
+[README.md](https://github.com/user-attachments/files/36397585/README.md)
 # Slava Gerts
 
-Senior product engineer in Belgrade. For 10+ years I've built web apps, mostly in healthcare: portals for physicians and patients and the back-office tools behind them. I'm usually the tech lead on the features I work on. I take a business request, write the design, get the owners of every affected system to agree on it, and then build it with a small team, frontend and backend.
+Senior frontend and full-stack engineer in Belgrade. For 10+ years I've built web apps, mostly in healthcare: portals for physicians and patients and the back-office tools behind them. I'm usually the tech lead on the features I work on. I take a business request, write the design, get the owners of every affected system to agree on it, and then build it with a small team, frontend and backend.
 
 My main tools are React and TypeScript. About half of my time goes to the backend: Python/Django, Kafka, Elasticsearch.
 
@@ -12,7 +12,7 @@ My main tools are React and TypeScript. About half of my time goes to the backen
 | Couples genetic screening | Tech lead, 5–6 engineers, 7 months | Shipped two weeks early; 1,000+ couples tested per month |
 | Settings from ~10 systems in one place | Tech lead and sole developer, 3 months | One backend and UI; new setting takes minutes to add; no regressions |
 | Physician dashboard on Elasticsearch | Co-implementer | 6s for 10 rows became 2s for 100 rows |
-| Shared UI kit | One of the founders | 40+ components, used by about 10 apps |
+| Shared UI kit | Standardization group, components team | 40+ components, used by about 10 apps |
 | One API over 5 risk services | Tech lead, 2 engineers, 2 months | Clients call one endpoint; partial results when a service fails |
 | lodash and moment removal | Sole developer, AI-assisted | 6 apps, 100+ files, one week, no production regressions |
 
@@ -54,7 +54,7 @@ A colleague proposed a precomputed Elasticsearch index built just for this view.
 
 <br>
 
-Acquisitions left apps on Bootstrap, Material UI and copy-pasted components. A few of us from different teams started a working group, split the work between us and built 40+ components in Storybook, with semantic markup, ARIA and keyboard navigation from the start. Apps moved over gradually, each by the person who knew it best. We never remove props, only deprecate them, so no app was forced into a breaking upgrade. Removing Bootstrap from my team's app cleared several dozen security alerts.
+Acquisitions left apps on Bootstrap, Material UI and copy-pasted components. A few of us from different teams set up a standardization group: shared components, configs and ESLint rules, published as internal packages every project installs. I worked on the components: 40+ of them, built with SCSS modules and documented in Storybook, with semantic markup, ARIA and keyboard navigation from the start. Select, date picker and input masking wrap proven libraries; the rest is our own code. Apps moved over gradually, each by the person who knew it best. We never remove props, only deprecate them, so no app was forced into a breaking upgrade. Removing Bootstrap from my team's app cleared several dozen security alerts.
 
 </details>
 
@@ -73,6 +73,7 @@ React, TypeScript, Next.js, Redux Toolkit, Zustand, Storybook · Python/Django, 
 
 - Going deeper into system design and architecture of distributed systems
 - Applying AI tools to real business problems: RAG, MCP, agents with a human in the loop, and checking that the output is actually right
+- Building an MCP server that gives coding agents a short structural summary of React components instead of the whole file
 
 ## Contact
 
